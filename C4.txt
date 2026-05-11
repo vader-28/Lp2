@@ -1,0 +1,14 @@
+Setup
+→ Object Manager
+→ Create Courses Object (new)
+→ Fields & Relationships → Add fields
+→ Add Lookup Relationship → Students
+→ New Tab → Courses
+→ App Manager → New Lightning App
+→ Add Home, Reports, Dashboard, Students, Courses
+→ System Administrator → Save & Finish
+→ Reports → New Report → Courses with student_1
+→ Save & Run → College Report ✓
+→ Dashboards → New Dashboard
+→ + Component → College Report → Bar Chart
+→ Save → Done ✓

@@ -1,0 +1,14 @@
+1. Open AWS → Go to EC2 Dashboard
+2. Click Launch Instance
+3. Name the Instance
+4. Select AMI (Ubuntu)
+5. Create Key-Pair → download .pem file
+6. Enable HTTP & HTTPS in Security Group
+7. Click Launch Instance
+8. Select Instance → Checkbox
+9. Click Connect
+10. Go to SSH Client tab
+11. Run the 3 SSH commands shown
+12. nano hello.py
+13. Write code → Ctrl+O → Ctrl+X
+14. python3 hello.py

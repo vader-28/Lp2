@@ -1,0 +1,10 @@
+Setup
+→ Object Manager → Create Object (Books)
+→ Fields & Relationships → Add 3 fields
+→ Tabs → New Tab → Select Books
+→ App Manager → New Lightning App
+→ Name → Select Tab → System Admin → Save
+→ Add 3 Users
+→ Developer Console → Query Editor
+SELECT Name, Author__c, Price__c FROM Books__c
+→ SELECT query → Execute ✓

@@ -1,0 +1,22 @@
+1. Check whether virtualization is enabled.
+To check the status run following command: sudo dmesg | grep kvm
+If there is no output, then virtualization is enabled otherwise the feature must be enabled
+in the bios.
+------------------------------------------------------------------------------------------------------------------
+2. Install Required Packages Update the package list and install necessary components:
+sudo apt update sudo apt install qemu-kvm libvirt-daemon-system virt-manager
+------------------------------------------------------------------------------------------------------------------
+3. Add the Current User to the libvirt Group
+sudo adduser $USER libvirt
+------------------------------------------------------------------------------------------------------------------
+4. Enable and Start the libvirt Service
+sudo systemctl enable libvirtd.service --now
+------------------------------------------------------------------------------------------------------------------
+5. Log Out and Log In Again Log out of the current desktop session and log in again to apply
+group membership changes.
+------------------------------------------------------------------------------------------------------------------
+6. Launch Virtual Machine Manager
+virt-manager
+Open the Virtual Machine Manager application from the system menu. The option
+“QEMU/KVM” should be visible, indicating successful configuration.
+https://www.kali.org/get-kali/#kali-installer-images 
